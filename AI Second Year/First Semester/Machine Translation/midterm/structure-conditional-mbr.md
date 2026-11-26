@@ -73,7 +73,7 @@ $$u_{\text{cl}}(y, y') = \mathbb{1}\{C(y) = C(y')\} \times u(y, y') \times \math
 
 1. $\mathbb{1}\{C(y) = C(y')\}$ — "No cross-cluster comparisons"
 2. $u(y, y')$ — "Standard similarity score"
-3. $\mathbf{1}\{C(y) = C^*\}$ — "Only the largest cluster can win": $C^*$
+3. $\mathbf{1}\lbrace C(y) = C^{\ast} \rbrace$ — "Only the largest cluster can win": $C^{\ast}$
 
 #### Structure Embeddings
 
